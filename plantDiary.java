@@ -14,7 +14,7 @@ public class PlantDiaryApp extends JFrame {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> new PlantDiaryApp().setVisible(true));
     }
-
+    // function 
     public PlantDiaryApp() {
         setTitle("🌿 Plant Diary Pro");
         setSize(850, 500);
